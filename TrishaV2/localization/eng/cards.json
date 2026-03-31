@@ -1,0 +1,97 @@
+{
+  "TRISHAV2-TRISHA_STRIKE_CARD.title": "Trisha Strike",
+  "TRISHAV2-TRISHA_STRIKE_CARD.description": "Deal [b]{Damage}[/b] damage.",
+
+  "TRISHAV2-TRISHA_DEFEND_CARD.title": "Trisha Defend",
+  "TRISHAV2-TRISHA_DEFEND_CARD.description": "Gain [b]{Block}[/b] Block.",
+
+  "TRISHAV2-SHADOW_SLASH_CARD.title": "Shadow Slash",
+  "TRISHAV2-SHADOW_SLASH_CARD.description": "Deal [b]{Damage}[/b] damage. Gain [b]5%[/b] permanent Crit Rate. If this is the first card played this turn, return it to your hand.",
+
+  "TRISHAV2-SHADOW_GUARD_CARD.title": "Shadow Guard",
+  "TRISHAV2-SHADOW_GUARD_CARD.description": "Gain [b]{Block}[/b] Block. Gain [b]1[/b] Shadow Stack.",
+
+  "TRISHAV2-BANDAGE_CARD.title": "Bandage",
+  "TRISHAV2-BANDAGE_CARD.description": "Gain [b]{Block}[/b] Block. Draw [b]{Draw}[/b] card(s).",
+
+  "TRISHAV2-PROBE_CARD.title": "Probe",
+  "TRISHAV2-PROBE_CARD.description": "Deal [b]{Damage}[/b] damage. On Crit: Draw [b]1[/b] card.",
+
+  "TRISHAV2-PHANTOM_STRIKE_CARD.title": "Phantom Strike",
+  "TRISHAV2-PHANTOM_STRIKE_CARD.description": "Deal [b]{Damage}[/b] damage. Apply [b]1[/b] Weak. Gain [b]5%[/b] permanent Crit Rate.",
+
+  "TRISHAV2-SHADOW_SCATTER_CARD.title": "Shadow Scatter",
+  "TRISHAV2-SHADOW_SCATTER_CARD.description": "Deal [b]{Damage}[/b] damage to ALL enemies. If [b]3+[/b] cards played this turn, deal [b]{EnhancedDamage}[/b] damage instead.",
+
+  "TRISHAV2-SHADOW_BLADE_SWEEP_CARD.title": "Shadow Blade Sweep",
+  "TRISHAV2-SHADOW_BLADE_SWEEP_CARD.description": "Deal [b]{Damage}[/b] + [b]{ExtraDamage}[/b] damage to ALL enemies.",
+
+  "TRISHAV2-EXPLOIT_WEAKNESS_CARD.title": "Exploit Weakness",
+  "TRISHAV2-EXPLOIT_WEAKNESS_CARD.description": "Deal [b]{Damage}[/b] damage. If target is Weak, deal [b]{DoubleDamage}[/b] damage instead.",
+
+  "TRISHAV2-SHADOW_ASSAULT_CARD.title": "Shadow Assault",
+  "TRISHAV2-SHADOW_ASSAULT_CARD.description": "Deal [b]{Damage}[/b] damage. If total Crit Rate is at [b]100%[/b], deal [b]10[/b] bonus damage. If this is your only Attack in hand, guaranteed Crit.",
+
+  "TRISHAV2-KILLING_INTENT_CARD.title": "Killing Intent",
+  "TRISHAV2-KILLING_INTENT_CARD.description": "Gain [b]{CritRate}%[/b] Crit Rate this turn.",
+
+  "TRISHAV2-SHADOW_STEP_CARD.title": "Shadow Step",
+  "TRISHAV2-SHADOW_STEP_CARD.description": "Gain [b]{CritRate}%[/b] permanent Crit Rate.",
+
+  "TRISHAV2-SHADOW_ACCUMULATION_CARD.title": "Shadow Accumulation",
+  "TRISHAV2-SHADOW_ACCUMULATION_CARD.description": "Gain [b]{Stacks}[/b] Shadow Stack(s) at the start of each turn.",
+
+  "TRISHAV2-SHADOW_GUARD_INSTINCT_CARD.title": "Shadow Guard Instinct",
+  "TRISHAV2-SHADOW_GUARD_INSTINCT_CARD.description": "Gain [b]{Amount}[/b] layer(s) of Shadow Guard Instinct. Gain Block whenever Crit Rate increases.",
+
+  "TRISHAV2-HEARPIERCER_CARD.title": "Hearpiercer",
+  "TRISHAV2-HEARPIERCER_CARD.description": "Deal [b]{Damage}[/b] damage. Apply [b]{EffectDmg}[/b] Hearpiercer Effect. Deals damage to all enemies whenever Crit Rate changes.",
+
+  "TRISHAV2-SHADOW_HIDE_PREP_CARD.title": "Shadow Hide Prep",
+  "TRISHAV2-SHADOW_HIDE_PREP_CARD.description": "Gain [b]{Block}[/b] Block. Exhaust the top card of your draw pile. Gain [b]1[/b] Shadow Stack.",
+
+  "TRISHAV2-SHADOW_CURTAIN_RETURN_CARD.title": "Shadow Curtain Return",
+  "TRISHAV2-SHADOW_CURTAIN_RETURN_CARD.description": "Gain [b]{Block}[/b] Block. If a free card was just played via Shadow Stacks, gain [b]{EnergyBonus}[/b] Energy.",
+
+  "TRISHAV2-SHADOW_ENERGY_CONVERT_CARD.title": "Shadow Energy Convert",
+  "TRISHAV2-SHADOW_ENERGY_CONVERT_CARD.description": "Discard a card from your hand. Gain [b]{Stacks}[/b] Shadow Stack(s).",
+
+  "TRISHAV2-SHADOW_LAYOUT_CARD.title": "Shadow Layout",
+  "TRISHAV2-SHADOW_LAYOUT_CARD.description": "Draw [b]{DrawCount}[/b] cards. Place a card from your hand on top of your draw pile.",
+
+  "TRISHAV2-ACCELERATE_CARD.title": "Accelerate",
+  "TRISHAV2-ACCELERATE_CARD.description": "Exhaust. Draw [b]{DrawCount}[/b] cards. Newly drawn cards cost [b]1[/b] less this turn.",
+
+  "TRISHAV2-SHADOW_REPLAY_CARD.title": "Shadow Replay",
+  "TRISHAV2-SHADOW_REPLAY_CARD.description": "Exhaust. Choose a card in your hand. Grant it the Replay enchantment.",
+
+  "TRISHAV2-SHADOW_PIERCE_CARD.title": "Shadow Pierce",
+  "TRISHAV2-SHADOW_PIERCE_CARD.description": "Deal [b]{Damage}[/b] damage. Draw [b]2[/b] cards. If you drew an Attack card, deal [b]{AoeDmg}[/b] damage to ALL enemies.",
+
+  "TRISHAV2-EXTREME_KILLING_INTENT_CARD.title": "Extreme Killing Intent",
+  "TRISHAV2-EXTREME_KILLING_INTENT_CARD.description": "Gain Extreme Killing Intent. When Crit Rate would exceed [b]100%[/b], gain [b]{StrengthPerOverflow}[/b] Strength instead.",
+
+  "TRISHAV2-LETHAL_ECHO_CARD.title": "Lethal Echo",
+  "TRISHAV2-LETHAL_ECHO_CARD.description": "Gain Lethal Echo. Whenever you Crit, draw [b]1[/b] card.",
+
+  "TRISHAV2-PYRE_CARD.title": "Pyre",
+  "TRISHAV2-PYRE_CARD.description": "Apply [b]{StatusAmount}[/b] Vulnerable and [b]{StatusAmount}[/b] Weak to ALL enemies. Gain [b]{CritRate}%[/b] Crit Rate for this combat.",
+
+  "TRISHAV2-SHADOW_EXPLOSION_CARD.title": "Shadow Explosion",
+  "TRISHAV2-SHADOW_EXPLOSION_CARD.description": "Consume all Shadow Stacks. Deal [b]{Damage}[/b] x (stacks) damage to ALL enemies.",
+
+  "TRISHAV2-SHADOW_PIERCE_CHAIN_CARD.title": "Shadow Pierce Chain",
+  "TRISHAV2-SHADOW_PIERCE_CHAIN_CARD.description": "Deal [b]{Damage}[/b] damage. Draw [b]1[/b] card. If it is a Skill, repeat this attack.",
+
+  "TRISHAV2-SHADOW_SWORD_DANCE_CARD.title": "Shadow Sword Dance",
+  "TRISHAV2-SHADOW_SWORD_DANCE_CARD.description": "Deal [b]{Damage}[/b] damage [b]{HitCount}[/b] times. Each hit gains [b]1[/b] Shadow Stack.",
+
+  "TRISHAV2-SHADOW_VEIL_CARD.title": "Shadow Veil",
+  "TRISHAV2-SHADOW_VEIL_CARD.description": "Exhaust. Clear all Shadow Stacks. Gain [b]1[/b] Intangible.",
+
+  "TRISHAV2-SEND_TO_GOD_CARD.title": "Send to God",
+  "TRISHAV2-SEND_TO_GOD_CARD.description": "Exhaust. Deal [b]{Damage}[/b] damage. Heal for [b]1/10[/b] of the unblocked damage dealt (minimum 1).",
+
+  "TRISHAV2-SHADOW_SHIELD_CONVERT_CARD.title": "Shadow Shield Convert",
+  "TRISHAV2-SHADOW_SHIELD_CONVERT_CARD.description": "Gain Block equal to your total Crit Rate x [b]{Multiplier}[/b]."
+}

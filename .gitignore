@@ -1,0 +1,22 @@
+# 编译产物
+bin/
+obj/
+
+# Godot 缓存
+.godot/
+*.import
+*.uid
+
+# NuGet 包
+packages/
+
+# Visual Studio
+.vs/
+*.DotSettings.user
+TrishaV2.sln.DotSettings
+
+# 本地配置（包含本机路径，不应共享）
+local.props
+
+# Godot 项目配置（可选，看你是否想共享）
+export_presets.cfg

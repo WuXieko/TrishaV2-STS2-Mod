@@ -1,0 +1,17 @@
+{
+  "TRISHAV2-SHADOW_CLONE_RELIC.title": "Shadow Clone",
+  "TRISHAV2-SHADOW_CLONE_RELIC.description": "Shadow Slash returns to your hand when played first each turn. Other cards give 1 Shadow Stack. At 5 Stacks, next card costs 0 and stacks clear.",
+  "TRISHAV2-SHADOW_CLONE_RELIC.flavor": "A flicker of darkness that follows her every move.",
+
+  "TRISHAV2-ENDLESS_SCABBARD_RELIC.title": "Endless Scabbard",
+  "TRISHAV2-ENDLESS_SCABBARD_RELIC.description": "Critical hits deal [b]1.75x[/b] damage instead of 1.5x.",
+  "TRISHAV2-ENDLESS_SCABBARD_RELIC.flavor": "The blade never runs out.",
+
+  "TRISHAV2-MAGIC_STRAWBERRY_RELIC.title": "Magic Strawberry",
+  "TRISHAV2-MAGIC_STRAWBERRY_RELIC.description": "At the start of each combat, gain [b]5%[/b] permanent Crit Rate.",
+  "TRISHAV2-MAGIC_STRAWBERRY_RELIC.flavor": "Strangely sweet, yet deadly.",
+
+  "TRISHAV2-FRIDGE_RELIC.title": "Fridge",
+  "TRISHAV2-FRIDGE_RELIC.description": "Once per combat: When you have no cards in hand and no Energy, gain [b]3[/b] Energy and draw [b]3[/b] cards.",
+  "TRISHAV2-FRIDGE_RELIC.flavor": "Something cold waits inside."
+}

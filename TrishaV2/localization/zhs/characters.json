@@ -1,0 +1,16 @@
+{
+  "TRISHAV2-TRISHA_CHARACTER.title": "特丽莎",
+  "TRISHAV2-TRISHA_CHARACTER.titleObject": "特丽莎",
+  "TRISHAV2-TRISHA_CHARACTER.description": "一名暗影刺客，将黑暗编织成毁灭性的暴击。",
+  "TRISHAV2-TRISHA_CHARACTER.pronounObject": "她",
+  "TRISHAV2-TRISHA_CHARACTER.possessiveAdjective": "她的",
+  "TRISHAV2-TRISHA_CHARACTER.pronounPossessive": "她的",
+  "TRISHAV2-TRISHA_CHARACTER.pronounSubject": "她",
+  "TRISHAV2-TRISHA_CHARACTER.goldMonologue": "金币在暗影中总有其用途。",
+  "TRISHAV2-TRISHA_CHARACTER.eventDeathPrevention": "她在最后一刻滑入暗影之中……",
+  "TRISHAV2-TRISHA_CHARACTER.aromaPrinciple": "暗影",
+  "TRISHAV2-TRISHA_CHARACTER.cardsModifierTitle": "暗影",
+  "TRISHAV2-TRISHA_CHARACTER.cardsModifierDescription": "注入暗影能量的牌。",
+  "TRISHAV2-TRISHA_CHARACTER.banter.alive.endTurnPing": "轮到你了。",
+  "TRISHAV2-TRISHA_CHARACTER.banter.dead.endTurnPing": "……"
+}

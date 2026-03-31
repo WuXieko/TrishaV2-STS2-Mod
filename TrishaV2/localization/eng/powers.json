@@ -1,0 +1,37 @@
+{
+  "TRISHAV2-CRIT_RATE_POWER.title": "Crit Rate",
+  "TRISHAV2-CRIT_RATE_POWER.description": "Permanently increases Crit Rate.",
+  "TRISHAV2-CRIT_RATE_POWER.smartDescription": "Crit Rate {Amount}%",
+
+  "TRISHAV2-TURN_CRIT_RATE_POWER.title": "Turn Crit Rate",
+  "TRISHAV2-TURN_CRIT_RATE_POWER.description": "Increases Crit Rate this turn. Removed at end of turn.",
+  "TRISHAV2-TURN_CRIT_RATE_POWER.smartDescription": "Turn Crit Rate {Amount}%",
+
+  "TRISHAV2-SHADOW_STACKS_POWER.title": "Shadow Stacks",
+  "TRISHAV2-SHADOW_STACKS_POWER.description": "Each stack grants [b]2%[/b] Crit Rate. At [b]5[/b] stacks, the next card you play costs [b]0[/b]. Stacks are then cleared.",
+  "TRISHAV2-SHADOW_STACKS_POWER.smartDescription": "Shadow Stacks {Amount} (each +2% Crit)",
+
+  "TRISHAV2-SHADOW_STEP_POWER.title": "Shadow Step",
+  "TRISHAV2-SHADOW_STEP_POWER.description": "Passively grants Crit Rate.",
+  "TRISHAV2-SHADOW_STEP_POWER.smartDescription": "Shadow Step",
+
+  "TRISHAV2-SHADOW_ACCUMULATION_POWER.title": "Shadow Accumulation",
+  "TRISHAV2-SHADOW_ACCUMULATION_POWER.description": "Gain Shadow Stack(s) at the start of each turn.",
+  "TRISHAV2-SHADOW_ACCUMULATION_POWER.smartDescription": "Shadow Accumulation {Amount}",
+
+  "TRISHAV2-SHADOW_GUARD_INSTINCT_POWER.title": "Shadow Guard Instinct",
+  "TRISHAV2-SHADOW_GUARD_INSTINCT_POWER.description": "Whenever your Crit Rate increases, gain Block.",
+  "TRISHAV2-SHADOW_GUARD_INSTINCT_POWER.smartDescription": "Shadow Guard Instinct {Amount}",
+
+  "TRISHAV2-LETHAL_ECHO_POWER.title": "Lethal Echo",
+  "TRISHAV2-LETHAL_ECHO_POWER.description": "Whenever you land a Critical Hit, draw [b]1[/b] card.",
+  "TRISHAV2-LETHAL_ECHO_POWER.smartDescription": "Lethal Echo",
+
+  "TRISHAV2-EXTREME_KILLING_INTENT_POWER.title": "Extreme Killing Intent",
+  "TRISHAV2-EXTREME_KILLING_INTENT_POWER.description": "When Crit Rate would exceed [b]100%[/b], gain Strength instead.",
+  "TRISHAV2-EXTREME_KILLING_INTENT_POWER.smartDescription": "Extreme Killing Intent",
+
+  "TRISHAV2-HEARPIERCER_EFFECT_POWER.title": "Hearpiercer Effect",
+  "TRISHAV2-HEARPIERCER_EFFECT_POWER.description": "Whenever your Crit Rate changes, deal damage to ALL enemies. Removed at end of turn.",
+  "TRISHAV2-HEARPIERCER_EFFECT_POWER.smartDescription": "Hearpiercer Effect {Amount}"
+}

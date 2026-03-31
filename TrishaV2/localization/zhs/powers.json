@@ -1,0 +1,37 @@
+{
+  "TRISHAV2-CRIT_RATE_POWER.title": "暴击率",
+  "TRISHAV2-CRIT_RATE_POWER.description": "永久增加暴击率。",
+  "TRISHAV2-CRIT_RATE_POWER.smartDescription": "暴击率 {Amount}%",
+
+  "TRISHAV2-TURN_CRIT_RATE_POWER.title": "本回合暴击率",
+  "TRISHAV2-TURN_CRIT_RATE_POWER.description": "本回合暴击率提升。回合结束时移除。",
+  "TRISHAV2-TURN_CRIT_RATE_POWER.smartDescription": "本回合暴击率 {Amount}%",
+
+  "TRISHAV2-SHADOW_STACKS_POWER.title": "暗影堆叠",
+  "TRISHAV2-SHADOW_STACKS_POWER.description": "每层提供 [b]2%[/b] 暴击率。达到 [b]5[/b] 层时，下一张牌费用变为 [b]0[/b]，随后清除所有堆叠。",
+  "TRISHAV2-SHADOW_STACKS_POWER.smartDescription": "暗影堆叠 {Amount}（每层 +2% 暴击率）",
+
+  "TRISHAV2-SHADOW_STEP_POWER.title": "暗影步",
+  "TRISHAV2-SHADOW_STEP_POWER.description": "被动提供暴击率。",
+  "TRISHAV2-SHADOW_STEP_POWER.smartDescription": "暗影步",
+
+  "TRISHAV2-SHADOW_ACCUMULATION_POWER.title": "暗影积累",
+  "TRISHAV2-SHADOW_ACCUMULATION_POWER.description": "每回合开始自动获得暗影堆叠。",
+  "TRISHAV2-SHADOW_ACCUMULATION_POWER.smartDescription": "暗影积累 {Amount}",
+
+  "TRISHAV2-SHADOW_GUARD_INSTINCT_POWER.title": "暗影防卫本能",
+  "TRISHAV2-SHADOW_GUARD_INSTINCT_POWER.description": "每次暴击率提升时，获得格挡。",
+  "TRISHAV2-SHADOW_GUARD_INSTINCT_POWER.smartDescription": "暗影防卫本能 {Amount}",
+
+  "TRISHAV2-LETHAL_ECHO_POWER.title": "致命回响",
+  "TRISHAV2-LETHAL_ECHO_POWER.description": "每次暴击时摸 [b]1[/b] 张牌。",
+  "TRISHAV2-LETHAL_ECHO_POWER.smartDescription": "致命回响",
+
+  "TRISHAV2-EXTREME_KILLING_INTENT_POWER.title": "极限杀意",
+  "TRISHAV2-EXTREME_KILLING_INTENT_POWER.description": "暴击率溢出 [b]100%[/b] 时，改为获得力量。",
+  "TRISHAV2-EXTREME_KILLING_INTENT_POWER.smartDescription": "极限杀意",
+
+  "TRISHAV2-HEARPIERCER_EFFECT_POWER.title": "穿心者效果",
+  "TRISHAV2-HEARPIERCER_EFFECT_POWER.description": "每次暴击率变化时，对所有敌人造成伤害。回合结束时移除。",
+  "TRISHAV2-HEARPIERCER_EFFECT_POWER.smartDescription": "穿心者效果 {Amount}"
+}

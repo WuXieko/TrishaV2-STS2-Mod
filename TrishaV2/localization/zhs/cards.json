@@ -1,0 +1,97 @@
+{
+  "TRISHAV2-TRISHA_STRIKE_CARD.title": "Trisha砍击",
+  "TRISHAV2-TRISHA_STRIKE_CARD.description": "造成 [b]{Damage}[/b] 点伤害。",
+
+  "TRISHAV2-TRISHA_DEFEND_CARD.title": "Trisha防御",
+  "TRISHAV2-TRISHA_DEFEND_CARD.description": "获得 [b]{Block}[/b] 点格挡。",
+
+  "TRISHAV2-SHADOW_SLASH_CARD.title": "暗影斩",
+  "TRISHAV2-SHADOW_SLASH_CARD.description": "造成 [b]{Damage}[/b] 点伤害。获得 [b]5%[/b] 永久暴击率。若为本回合第一张打出的牌，则返回手牌。",
+
+  "TRISHAV2-SHADOW_GUARD_CARD.title": "暗影守护",
+  "TRISHAV2-SHADOW_GUARD_CARD.description": "获得 [b]{Block}[/b] 点格挡。获得 [b]1[/b] 层暗影堆叠。",
+
+  "TRISHAV2-BANDAGE_CARD.title": "绷带",
+  "TRISHAV2-BANDAGE_CARD.description": "获得 [b]{Block}[/b] 点格挡。摸 [b]{Draw}[/b] 张牌。",
+
+  "TRISHAV2-PROBE_CARD.title": "探测",
+  "TRISHAV2-PROBE_CARD.description": "造成 [b]{Damage}[/b] 点伤害。暴击时：摸 [b]1[/b] 张牌。",
+
+  "TRISHAV2-PHANTOM_STRIKE_CARD.title": "幻影打击",
+  "TRISHAV2-PHANTOM_STRIKE_CARD.description": "造成 [b]{Damage}[/b] 点伤害。施加 [b]1[/b] 层虚弱。获得 [b]5%[/b] 永久暴击率。",
+
+  "TRISHAV2-SHADOW_SCATTER_CARD.title": "暗影散射",
+  "TRISHAV2-SHADOW_SCATTER_CARD.description": "对所有敌人造成 [b]{Damage}[/b] 点伤害。若本回合已打出 [b]3[/b] 张以上的牌，改为造成 [b]{EnhancedDamage}[/b] 点伤害。",
+
+  "TRISHAV2-SHADOW_BLADE_SWEEP_CARD.title": "暗影刃扫",
+  "TRISHAV2-SHADOW_BLADE_SWEEP_CARD.description": "对所有敌人造成 [b]{Damage}[/b] + [b]{ExtraDamage}[/b] 点伤害。",
+
+  "TRISHAV2-EXPLOIT_WEAKNESS_CARD.title": "弱点利用",
+  "TRISHAV2-EXPLOIT_WEAKNESS_CARD.description": "造成 [b]{Damage}[/b] 点伤害。若目标处于虚弱状态，改为造成 [b]{DoubleDamage}[/b] 点伤害。",
+
+  "TRISHAV2-SHADOW_ASSAULT_CARD.title": "暗影突击",
+  "TRISHAV2-SHADOW_ASSAULT_CARD.description": "造成 [b]{Damage}[/b] 点伤害。若总暴击率达到 [b]100%[/b]，额外造成 [b]10[/b] 点伤害。若手牌中只剩此一张攻击牌，必定暴击。",
+
+  "TRISHAV2-KILLING_INTENT_CARD.title": "杀意",
+  "TRISHAV2-KILLING_INTENT_CARD.description": "本回合暴击率 + [b]{CritRate}%[/b]。",
+
+  "TRISHAV2-SHADOW_STEP_CARD.title": "暗影步",
+  "TRISHAV2-SHADOW_STEP_CARD.description": "永久暴击率 + [b]{CritRate}%[/b]。",
+
+  "TRISHAV2-SHADOW_ACCUMULATION_CARD.title": "暗影积累",
+  "TRISHAV2-SHADOW_ACCUMULATION_CARD.description": "每回合开始自动获得 [b]{Stacks}[/b] 层暗影堆叠。",
+
+  "TRISHAV2-SHADOW_GUARD_INSTINCT_CARD.title": "暗影防卫本能",
+  "TRISHAV2-SHADOW_GUARD_INSTINCT_CARD.description": "获得 [b]{Amount}[/b] 层暗影防卫本能。每次暴击率提升时获得格挡。",
+
+  "TRISHAV2-HEARPIERCER_CARD.title": "穿心者",
+  "TRISHAV2-HEARPIERCER_CARD.description": "造成 [b]{Damage}[/b] 点伤害。施加 [b]{EffectDmg}[/b] 层穿心效果。每次暴击率变化时对所有敌人造成伤害。",
+
+  "TRISHAV2-SHADOW_HIDE_PREP_CARD.title": "暗影潜伏准备",
+  "TRISHAV2-SHADOW_HIDE_PREP_CARD.description": "获得 [b]{Block}[/b] 点格挡。废除牌堆顶1张牌。获得 [b]1[/b] 层暗影堆叠。",
+
+  "TRISHAV2-SHADOW_CURTAIN_RETURN_CARD.title": "暗影帷幕回归",
+  "TRISHAV2-SHADOW_CURTAIN_RETURN_CARD.description": "获得 [b]{Block}[/b] 点格挡。若刚通过暗影堆叠打出了免费牌，获得 [b]{EnergyBonus}[/b] 点能量。",
+
+  "TRISHAV2-SHADOW_ENERGY_CONVERT_CARD.title": "暗影能量转换",
+  "TRISHAV2-SHADOW_ENERGY_CONVERT_CARD.description": "从手牌中弃置一张牌。获得 [b]{Stacks}[/b] 层暗影堆叠。",
+
+  "TRISHAV2-SHADOW_LAYOUT_CARD.title": "暗影布局",
+  "TRISHAV2-SHADOW_LAYOUT_CARD.description": "摸 [b]{DrawCount}[/b] 张牌。从手牌中选1张置于牌堆顶。",
+
+  "TRISHAV2-ACCELERATE_CARD.title": "加速",
+  "TRISHAV2-ACCELERATE_CARD.description": "消耗。摸 [b]{DrawCount}[/b] 张牌。本回合新摸到的牌费用 -1。",
+
+  "TRISHAV2-SHADOW_REPLAY_CARD.title": "暗影重播",
+  "TRISHAV2-SHADOW_REPLAY_CARD.description": "消耗。选手牌中1张，为其附加「重放」附魔。",
+
+  "TRISHAV2-SHADOW_PIERCE_CARD.title": "暗影穿刺",
+  "TRISHAV2-SHADOW_PIERCE_CARD.description": "造成 [b]{Damage}[/b] 点伤害。摸 [b]2[/b] 张牌。若摸到攻击牌，对所有敌人额外造成 [b]{AoeDmg}[/b] 点伤害。",
+
+  "TRISHAV2-EXTREME_KILLING_INTENT_CARD.title": "极限杀意",
+  "TRISHAV2-EXTREME_KILLING_INTENT_CARD.description": "获得极限杀意。此后暴击率溢出 [b]100%[/b] 时，改为获得 [b]{StrengthPerOverflow}[/b] 点力量。",
+
+  "TRISHAV2-LETHAL_ECHO_CARD.title": "致命回响",
+  "TRISHAV2-LETHAL_ECHO_CARD.description": "获得致命回响。每次暴击时摸 [b]1[/b] 张牌。",
+
+  "TRISHAV2-PYRE_CARD.title": "火葬堆",
+  "TRISHAV2-PYRE_CARD.description": "对所有敌人各施加 [b]{StatusAmount}[/b] 层脆弱和 [b]{StatusAmount}[/b] 层虚弱。本场战斗暴击率 + [b]{CritRate}%[/b]。",
+
+  "TRISHAV2-SHADOW_EXPLOSION_CARD.title": "暗影爆炸",
+  "TRISHAV2-SHADOW_EXPLOSION_CARD.description": "消耗所有暗影堆叠。对所有敌人造成 [b]{Damage}[/b] x 堆叠数 点伤害。",
+
+  "TRISHAV2-SHADOW_PIERCE_CHAIN_CARD.title": "暗影穿刺链",
+  "TRISHAV2-SHADOW_PIERCE_CHAIN_CARD.description": "造成 [b]{Damage}[/b] 点伤害。摸 [b]1[/b] 张牌。若为技能牌则再次发动此攻击。",
+
+  "TRISHAV2-SHADOW_SWORD_DANCE_CARD.title": "暗影剑舞",
+  "TRISHAV2-SHADOW_SWORD_DANCE_CARD.description": "造成 [b]{Damage}[/b] 点伤害，共 [b]{HitCount}[/b] 次。每次攻击获得 [b]1[/b] 层暗影堆叠。",
+
+  "TRISHAV2-SHADOW_VEIL_CARD.title": "暗影面纱",
+  "TRISHAV2-SHADOW_VEIL_CARD.description": "消耗。清除所有暗影堆叠。获得 [b]1[/b] 层无敌。",
+
+  "TRISHAV2-SEND_TO_GOD_CARD.title": "送你上天",
+  "TRISHAV2-SEND_TO_GOD_CARD.description": "消耗。造成 [b]{Damage}[/b] 点伤害。治疗穿透伤害的 [b]1/10[/b]（最少1点）。",
+
+  "TRISHAV2-SHADOW_SHIELD_CONVERT_CARD.title": "暗影盾转",
+  "TRISHAV2-SHADOW_SHIELD_CONVERT_CARD.description": "获得等于总暴击率 x [b]{Multiplier}[/b] 的格挡值。"
+}

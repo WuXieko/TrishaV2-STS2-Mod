@@ -1,0 +1,16 @@
+{
+  "TRISHAV2-TRISHA_CHARACTER.title": "Trisha",
+  "TRISHAV2-TRISHA_CHARACTER.titleObject": "Trisha",
+  "TRISHAV2-TRISHA_CHARACTER.description": "A shadow assassin who weaves darkness into devastating critical strikes.",
+  "TRISHAV2-TRISHA_CHARACTER.pronounObject": "her",
+  "TRISHAV2-TRISHA_CHARACTER.possessiveAdjective": "her",
+  "TRISHAV2-TRISHA_CHARACTER.pronounPossessive": "hers",
+  "TRISHAV2-TRISHA_CHARACTER.pronounSubject": "she",
+  "TRISHAV2-TRISHA_CHARACTER.goldMonologue": "Gold always has its uses in the shadows.",
+  "TRISHAV2-TRISHA_CHARACTER.eventDeathPrevention": "She slips into the shadows at the last moment...",
+  "TRISHAV2-TRISHA_CHARACTER.aromaPrinciple": "Darkness",
+  "TRISHAV2-TRISHA_CHARACTER.cardsModifierTitle": "Shadow",
+  "TRISHAV2-TRISHA_CHARACTER.cardsModifierDescription": "Cards infused with shadow energy.",
+  "TRISHAV2-TRISHA_CHARACTER.banter.alive.endTurnPing": "Your move.",
+  "TRISHAV2-TRISHA_CHARACTER.banter.dead.endTurnPing": "..."
+}

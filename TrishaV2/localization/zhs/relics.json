@@ -1,0 +1,17 @@
+{
+  "TRISHAV2-SHADOW_CLONE_RELIC.title": "暗影分身",
+  "TRISHAV2-SHADOW_CLONE_RELIC.description": "暗影斩作为本回合第一张牌打出时返回手牌。其余每打出1张牌获得1层暗影堆叠。堆叠达5层时，下一张牌费用为0，打出后清除所有堆叠。",
+  "TRISHAV2-SHADOW_CLONE_RELIC.flavor": "黑暗的残影，追随着她的每一步。",
+
+  "TRISHAV2-ENDLESS_SCABBARD_RELIC.title": "无尽剑鞘",
+  "TRISHAV2-ENDLESS_SCABBARD_RELIC.description": "暴击伤害倍率提升至 [b]1.75x[/b]（原为1.5x）。",
+  "TRISHAV2-ENDLESS_SCABBARD_RELIC.flavor": "剑锋永不消磨。",
+
+  "TRISHAV2-MAGIC_STRAWBERRY_RELIC.title": "魔法草莓",
+  "TRISHAV2-MAGIC_STRAWBERRY_RELIC.description": "每场战斗开始时，获得 [b]5%[/b] 永久暴击率。",
+  "TRISHAV2-MAGIC_STRAWBERRY_RELIC.flavor": "奇异的甜蜜，却致命无比。",
+
+  "TRISHAV2-FRIDGE_RELIC.title": "冰箱",
+  "TRISHAV2-FRIDGE_RELIC.description": "每场战斗限一次：当手牌为0且能量为0时，恢复 [b]3[/b] 点能量并抽 [b]3[/b] 张牌。",
+  "TRISHAV2-FRIDGE_RELIC.flavor": "里面藏着某种冰冷的东西。"
+}
